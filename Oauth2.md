@@ -2,6 +2,7 @@ kakao API 를 이용한 로그인
 
 - 카카오 로그인 api 를 사용하기 위해서는 카카오에서 는 client-id, client-secret ,redirect-uri 를 값을 확인해야 할 필요가 있다.
 
+# -yml 보안 
 - 위 세 값을 가져왔으면 yml 파일에다 넣어줘야한다.
     - 그전에 우린 Jasypt을 조금 알필요가 있다.
         - jasypt 란 properties 중요 내용을 암호해 주는거라고 생각하면 된다.
@@ -43,5 +44,6 @@ kakao API 를 이용한 로그인
 jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~") 입력하면 된다. </br>
 문자 암호화는 [여기](https://www.devglan.com/online-tools/jasypt-online-encryption-decryption)</br>
 
-이런 작업을 하고나면 ENC(DWDRIXvmmv9n65Y+9PxzQRkaeibuY/qQArOxKBD1fi7V92X5RzpAZGTRmU+9MNA+) 으로 입력하면 암호화된 
+이런 작업을 하고나면 ENC(위에서 암호화한 데이터) 입력하면 암호화가 된다. 
+
      
