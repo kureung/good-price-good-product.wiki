@@ -2,7 +2,6 @@
 
 <br>
 
-
 ## 쿠릉
 - LocalDate 직렬화
 
