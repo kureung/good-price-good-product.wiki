@@ -14,8 +14,8 @@ kakao API 를 이용한 로그인
                           bean: jasyptStringEncryptor     입력
               
 `
-@Configuration
-public class JasyptConfig {
+ @ Configuration
+ public class JasyptConfig {
 
     @Value("${jasypt.encryptor.password}")
     private String password;
