@@ -40,8 +40,8 @@ kakao API 를 이용한 로그인
 }
 
               
-jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~") 입력하면 된다. 
-문자 암호화는 [여기](https://www.devglan.com/online-tools/jasypt-online-encryption-decryption)
+jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~") 입력하면 된다. </br>
+문자 암호화는 [여기](https://www.devglan.com/online-tools/jasypt-online-encryption-decryption)</br>
 
 이런 작업을 하고나면 ENC(DWDRIXvmmv9n65Y+9PxzQRkaeibuY/qQArOxKBD1fi7V92X5RzpAZGTRmU+9MNA+) 으로 입력하면 암호화된 
      
