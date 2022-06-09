@@ -2,7 +2,7 @@ kakao API 를 이용한 로그인
 
 - 카카오 로그인 api 를 사용하기 위해서는 카카오에서 는 client-id, client-secret ,redirect-uri 를 값을 확인해야 할 필요가 있다.
 
-# -yml 보안 
+# yml 보안 
 - 위 세 값을 가져왔으면 yml 파일에다 넣어줘야한다.
     - 그전에 우린 Jasypt을 조금 알필요가 있다.
         - jasypt 란 properties 중요 내용을 암호해 주는거라고 생각하면 된다.
@@ -45,5 +45,44 @@ jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~"
 문자 암호화는 [여기](https://www.devglan.com/online-tools/jasypt-online-encryption-decryption)</br>
 
 이런 작업을 하고나면 ENC(위에서 암호화한 데이터) 입력하면 암호화가 된다. 
+
+# 로그인 과정
+사용자가 -> oauth2 login -> redirect-url -> kakao 로그인 (동의하고 계속) 클릭-> 
+
+kakao 인증 서버 가 client 에게 auth code 코드를 건네줌
+auth code는 attributes() 으로 가져오면 MAP 타입으로 되어있는데 
+
+{
+id="유저ID", connected_at="로그인기록", 
+properties= { nickname=강정훈, profile_image="이미지경로".jpg, thumbnail_image="이미지 경로".jpg },
+kakao_account=
+ {
+ profile_nickname_needs_agreement=false, profile_image_needs_agreement=false,
+ profile= {nickname="내이름",thumbnail_image_url="이미지경로110".jpg, profile_image_url="이미지640.jpg", is_default_image=false},
+ has_email=true, email_needs_agreement=false, is_email_valid=true, is_email_verified=true, email="이메일"
+ }
+}
+
+이런 형태로 되어 있다. 
+
+여기서 필요한 값을 가져와서
+1.이메일이있는지 비교
+2.있으면 이름 업데이트
+3.없다면 계정 생성->DB 저장 
+
+로그인은 확인은 세션으로 확인한다. 
+
+# 보안 경로
+
+크게 특별한건 없다.
+ .authorizeRequests().antMatchers("/", "/css/**", "/img/**", "/js/**", "/h2-console/**","/api/**").permitAll()
+같은 경우 위 경로 는 권한이 없어도 가능 
+
+ .antMatchers("/user").hasRole(Role.USER.name())
+이런 경우는 해당경로에 들어갈수있는 권한 설정
+
+
+
+
 
      
