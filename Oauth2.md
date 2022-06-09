@@ -13,7 +13,7 @@ kakao API 를 이용한 로그인
                           password: ${JASYPT_PASSWORD}
                           bean: jasyptStringEncryptor     입력
               
-'''
+`
 @Configuration
 public class JasyptConfig {
 
@@ -39,7 +39,7 @@ public class JasyptConfig {
     }
 }
 
-'''
+`
 을 만들어주면 끝 
               
            jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~") 입력하면 된다. 
