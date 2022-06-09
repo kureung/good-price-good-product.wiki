@@ -37,10 +37,7 @@ public class JasyptConfig {
         encryptor.setConfig(config);
         return encryptor;
     }
-}
-
-`
-을 만들어주면 끝 
+}`
               
            jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~") 입력하면 된다. 
            문자 암호화는 [여기](https://www.devglan.com/online-tools/jasypt-online-encryption-decryption)
