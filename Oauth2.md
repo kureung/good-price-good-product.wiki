@@ -122,4 +122,7 @@ ____db에 유저 ID 값을 불러오는데 추가적인 작업이 필요해서 �
 ____OAuth2User 리턴값을 살짝 손보는것이다.<br>
 ____이렇게하면 크게 수정할 필요없이 <br>
 ____put 하나만 넣어주면 된다.<br>
-     
+
+# CustomAccessDeniedHandler 
+          AccessDeniedHandler 을 커스텀해 
+     권한 부족시 이동 경로를 추가해줬다.
