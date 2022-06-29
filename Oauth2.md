@@ -53,8 +53,8 @@ kakao 인증 서버 가 client 에게 auth code 코드를 건네줌
 auth code는 attributes() 으로 가져오면 MAP 타입으로 되어있는데 
 
 {<br>
-> id="유저ID", connected_at="로그인기록", <br>
-properties= { nickname=강정훈, profile_image="이미지경로".jpg, thumbnail_image="이미지 경로".jpg },<br>
+  id="유저ID", connected_at="로그인기록", <br> 
+     properties= { nickname=강정훈, profile_image="이미지경로".jpg, thumbnail_image="이미지 경로".jpg },<br>
 kakao_account=<br>
  {<br>
  profile_nickname_needs_agreement=false, profile_image_needs_agreement=false,<br>
