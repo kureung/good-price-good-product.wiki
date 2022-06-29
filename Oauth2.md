@@ -6,11 +6,11 @@ kakao API 를 이용한 로그인 <br>
 <pre>
 <br>
 - 위 세 값을 가져왔으면 yml 파일에다 넣어줘야한다.
-    - 그전에 우린 Jasypt을 조금 알필요가 있다.
-        - jasypt 란 properties 중요 내용을 암호해 주는거라고 생각하면 된다.
-          사용방법은 환경변수에서 세팅이 필요한데 
-                환경변수 명: JASYPT_PASSWORD
-                        값: ( 비밀번호 입력 ) 
+- 그전에 우린 Jasypt을 조금 알필요가 있다.
+- jasypt 란 properties 중요 내용을 암호해 주는거라고 생각하면 된다.
+     사용방법은 환경변수에서 세팅이 필요한데 
+           환경변수 명: JASYPT_PASSWORD
+                    값: ( 비밀번호 입력 ) 
           yml 파일에 jasypt:
                        encryptor:
                           password: ${JASYPT_PASSWORD}
