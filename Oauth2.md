@@ -70,7 +70,8 @@ kakao_account=<br>
 2.있으면 이름 업데이트
 3.없다면 계정 생성->DB 저장 
 
-로그인은 확인은 세션으로 확인한다. 
+OAuth2User 에 user id 값 추가
+
 
 # 보안 경로
 
