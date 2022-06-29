@@ -108,7 +108,7 @@ kakao API 로그인 과정중 Authorization Code 값을 가공 하기 위해 추
 3. 간편하다. <br>
 
 # auth 로그인 과정중 유저 고유 ID 값을 Principal에 적용하기 까지의 방법들
-<pre>
+
  첫번째는 HttpServlet 에 세션을 건네 주는 방식으로 하려 했다
   하지만 security 는 보안에 관점있어 세션에 유저 정보를 저장하는건
   역시 맞지 않다 생각했다. 
@@ -121,6 +121,4 @@ kakao API 로그인 과정중 Authorization Code 값을 가공 하기 위해 추
         OAuth2User 리턴값을 살짝 손보는것이다.
         이렇게하면 크게 수정할 필요없이 
          put 하나만 넣어주면 된다.
-
-</pre>
      
