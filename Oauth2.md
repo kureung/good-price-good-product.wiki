@@ -73,8 +73,9 @@ auth code는 attributes() 으로 가져오면 MAP 타입으로 되어있는데
 1.이메일이있는지 비교 <br>
 2.있으면 이름 업데이트<br>
 3.없다면 계정 생성->DB 저장 <br>
-
-OAuth2User 에 user id 값 추가
+ <br>
+OAuthAttributes 에 user id 값 추가해 주면 <br>
+Principal 에서 user id 값이 을 구할수 있다.  <br>
 
 
 # 보안 경로
@@ -88,11 +89,11 @@ OAuth2User 에 user id 값 추가
 
 # Security_DTO 
 
-UserDetails 의 역할
-로그인후 사용자 정보를 가져오기 위해 추가 
+UserDetails 의 역할 <br>
+로그인후 사용자 정보를 가져오기 위해 추가  <br>
 <br>
-OAuth2Attributes 의 역할
-kakao API 로그인 과정중 Authorization Code 값을 가공 하기 위해 추가 
+OAuth2Attributes 의 역할 <br>
+kakao API 로그인 과정중 Authorization Code 값을 가공 하기 위해 추가  <br>
 
 
 
