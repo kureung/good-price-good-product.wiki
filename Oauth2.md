@@ -52,17 +52,17 @@ jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~"
 kakao 인증 서버 가 client 에게 auth code 코드를 건네줌
 auth code는 attributes() 으로 가져오면 MAP 타입으로 되어있는데 
 
-{
-id="유저ID", connected_at="로그인기록", 
-properties= { nickname=강정훈, profile_image="이미지경로".jpg, thumbnail_image="이미지 경로".jpg },
-kakao_account=
- {
- profile_nickname_needs_agreement=false, profile_image_needs_agreement=false,
- profile= {nickname="내이름",thumbnail_image_url="이미지경로110".jpg, profile_image_url="이미지640.jpg", is_default_image=false},
- has_email=true, email_needs_agreement=false, is_email_valid=true, is_email_verified=true, email="이메일"
- }
-}
-
+{<br>
+id="유저ID", connected_at="로그인기록", <br>
+properties= { nickname=강정훈, profile_image="이미지경로".jpg, thumbnail_image="이미지 경로".jpg },<br>
+kakao_account=<br>
+ {<br>
+ profile_nickname_needs_agreement=false, profile_image_needs_agreement=false,<br>
+ profile= {nickname="내이름",thumbnail_image_url="이미지경로110".jpg, profile_image_url="이미지640.jpg", is_default_image=false},<br>
+ has_email=true, email_needs_agreement=false, is_email_valid=true, is_email_verified=true, email="이메일"<br>
+ }<br>
+}<br>
+<br>
 이런 형태로 되어 있다. 
 
 여기서 필요한 값을 가져와서
