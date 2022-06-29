@@ -4,6 +4,7 @@ kakao API 를 이용한 로그인 <br>
 
 # yml 보안 
 <pre>
+<br>
 - 위 세 값을 가져왔으면 yml 파일에다 넣어줘야한다.
     - 그전에 우린 Jasypt을 조금 알필요가 있다.
         - jasypt 란 properties 중요 내용을 암호해 주는거라고 생각하면 된다.
@@ -13,9 +14,11 @@ kakao API 를 이용한 로그인 <br>
           yml 파일에 jasypt:
                        encryptor:
                           password: ${JASYPT_PASSWORD}
-                          bean: jasyptStringEncryptor     입력</pre>
-              
-`
+                          bean: jasyptStringEncryptor     입력
+</pre>
+ 
+
+<pre>      
  @Configuration
  public class JasyptConfig {
 
@@ -40,7 +43,7 @@ kakao API 를 이용한 로그인 <br>
         return encryptor;
     }
 }
-
+</pre>
               
 jasypt 로 암호화된 문자열은 yml 파일에서 ENC("암호화된 문자~") 입력하면 된다. </br>
 문자 암호화는 [여기](https://www.devglan.com/online-tools/jasypt-online-encryption-decryption)</br>
