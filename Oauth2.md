@@ -17,7 +17,7 @@ kakao API 를 이용한 로그인 <br>
                           bean: jasyptStringEncryptor     입력
 </pre>
  
-
+Jasypt config 추가 작업 
 <pre>      
  @Configuration
  public class JasyptConfig {
