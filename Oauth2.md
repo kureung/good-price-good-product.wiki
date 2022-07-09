@@ -95,18 +95,6 @@ UserDetails 의 역할 <br>
 OAuth2Attributes 의 역할 <br>
 kakao API 로그인 과정중 Authorization Code 값을 가공 하기 위해 추가  <br>
 
-
-# token 사용 안한 이유
-  > auth 인증 코드로만 로그인구현을 하고 싶어서 
-
-단점: 
-1. 추가적인 기능 없이는 로그인한 유저 생명 주기를 관리하지 못한다. <br>
-
-장점: <br>
-1. 항상 로그인 상태로 접속이 가능하다.<br>
-2. 서버 한개만 실행해도 로그인 기능을 사용할수 있다.<br>
-3. 간편하다. <br>
-
 # Security Context 에서 유저 ID 저장 
  > auth 로그인 과정중 유저 고유 ID 값을 Principal에 적용하기 까지의 방법들
 
