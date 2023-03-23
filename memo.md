@@ -96,21 +96,7 @@ OAuth2Attributes 의 역할 <br>
 kakao API 로그인 과정중 Authorization Code 값을 가공 하기 위해 추가  <br>
 
 # Security Context 에서 유저 ID 저장 
- > auth 로그인 과정중 유저 고유 ID 값을 Principal에 적용하기 까지의 방법들
-
-첫번째는 처음에는 HttpServlet 에 세션을 건네 주는 방식으로 하려 했다<br>
-____하지만 security 는 보안에 관점있어 세션에 유저 정보를 저장하는건<br>
-____역시 맞지 않다 생각했다. <br>
-
-두번째는 에는 security HTTPServletRequest  전달 값을 받아 <br>
-____유저 ID값을 Principal 에 전달은 가능하나 <br>
-____db에 유저 ID 값을 불러오는데 추가적인 작업이 필요해서 폐기<br>
-
-마지막은 OAuth User db 처리 하는 구간 에서<br>
-____OAuth2User 리턴값을 살짝 손보는것이다.<br>
-____이렇게하면 크게 수정할 필요없이 <br>
-____put 하나만 넣어주면 된다.<br>
+ > auth 로그인 과정중 유저 고유 ID 값을 Principal에 적용
 
 # CustomAccessDeniedHandler 
-          AccessDeniedHandler 을 커스텀해 
-     권한 부족시 이동 경로를 추가해줬다.
+    AccessDeniedHandler을 커스텀해 권한 부족시 이동 경로를 추가해줬다.
