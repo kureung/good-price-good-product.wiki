@@ -1,6 +1,9 @@
-**프로젝트 설명** : [README](https://github.com/kureung/good-price-good-product)
+**프로젝트 설명** : [README](https://github.com/kureung/good-price-good-product)<br>
 
-**기여 부분**
+**참여인원** : 2명 <br>
+**나의 역할** : 백엔드 <br>
+
+**기여 부분** 
 
 [⤴️ #247 배송원 기능 추가 `Merged`](https://github.com/kureung/good-price-good-product/pull/247)<br>
 [⤴️ #232 배송 기능 추가  `Merged`](https://github.com/kureung/good-price-good-product/pull/232)<br>
