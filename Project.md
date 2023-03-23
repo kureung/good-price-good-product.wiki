@@ -1,3 +1,5 @@
+**프로젝트 설명** : [README](https://github.com/kureung/good-price-good-product)
+
 **기여 부분**
 
 [⤴️ #247 배송원 기능 추가 `Merged`](https://github.com/kureung/good-price-good-product/pull/247)<br>
