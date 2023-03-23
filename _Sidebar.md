@@ -6,5 +6,5 @@
 
 
 ##  강씨
-- [memo](https://github.com/kureung/good-price-good-product/wiki/Oauth2)
+- [memo](https://github.com/kureung/good-price-good-product/wiki/memo)
 - [Project](https://github.com/kureung/good-price-good-product/wiki/Project) 
